@@ -13,8 +13,8 @@
 
 3. Explain how the hack worked.
 
-    *A small chip was planted on the motherboards of the servers, implanted during manufacturing process. They were designed to look like conditioning couplers, a common component of a motherboard. The chip was small but was able to manipulate the core operating insturctions that tell the server what to do as data moved across the motherboard. Where the chip was planted was important, as it allowed for the editing of information or injecting its own code into the instructions of the CPU.*
+    *A small chip was planted on the motherboards of the servers, implanted during manufacturing process. They were designed to look like conditioning couplers, a common component of a motherboard. The chip was small but was able to manipulate the core operating instructions that tell the server what to do as data moved across the motherboard. Where the chip was planted was important, as it allowed for the editing of information or injecting its own code into the instructions of the CPU.*
 
 4. How were investigators able to trace the chips back to the source?
 
-    *The attack being conducted on hardware let U.S. agencies follow a hard trail of where the servers were manufactured. This led them to subcontractors being used by Supermicro, which was concluded to be the work of a People's Liberation Army unit specializing in hardware attacks. 
+    *The attack being conducted on hardware let U.S. agencies follow a hard trail of where the servers were manufactured. This led them to subcontractors being used by Supermicro, which was concluded to be the work of a People's Liberation Army unit specializing in hardware attacks.*
