@@ -9,7 +9,7 @@
 
 2. What are the two ways for spies to alter a computer’s hardware?
 
-    *Hardware based attacks are completed by using one of two methods. Interdiction is a method of manipulating devices when they are in transit from manufacturer to customer. The other is called a seeding attack. It is when a product is is maniuplated during design and manufacturing.*
+    *Hardware based attacks are completed by using one of two methods. Interdiction is a method of manipulating devices when they are in transit from manufacturer to customer. The other is called a seeding attack. It is when a product is is manipulated during design and manufacturing.*
 
 3. Explain how the hack worked.
 
