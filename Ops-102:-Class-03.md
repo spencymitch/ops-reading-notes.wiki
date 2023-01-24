@@ -2,6 +2,8 @@
 
 [BIOS and CMOS](https://www.learncomputerscienceonline.com/bios/)
 
+This topic is important because it details the process in which a computer becomes a computer basically.
+
 1. What is the BIOS?
 
 *The BIOS (Basic Input Output System) is a system utility program which loads the operating system when the computer is switched on.*
